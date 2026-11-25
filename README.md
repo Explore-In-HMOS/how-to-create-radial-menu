@@ -1,7 +1,7 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
 
 # How To Create Radial Menu in Wearable
-Radial Menu is a HarmonyOS NEXT wearable device codelab, developed using ArkTS. 
+Radial Menu is a HarmonyOS wearable device codelab, developed using ArkTS. 
 It demonstrates how to implement a circular navigation interface that opens with a button press, providing quick access to functions and apps. 
 Built with ArkUI, it showcases smooth, intuitive interaction for smartwatch navigation.
 
